@@ -5,13 +5,13 @@
 #include <ArduinoOTA.h>
 
 // WiFi credentials
-const char* ssid = "PhoxHome";
-const char* password = "34tBu$5y69";
+const char* ssid = "";
+const char* password = "";
 
 // MQTT Broker settings
 const char* mqtt_server = "192.168.0.100";  // IP of your MQTT broker
 const char* mqtt_username = "mqtt";
-const char* mqtt_password = "$p4nkE101";
+const char* mqtt_password = "";
 const char* mqtt_topic_tx = "home/condo/hallway";
 const char* mqtt_topic_rx = "home/condo/alarm";
 const int mqtt_port = 1883;
